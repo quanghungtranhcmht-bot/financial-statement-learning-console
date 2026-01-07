@@ -207,17 +207,6 @@ layouts without violating determinism or traceability.
 - evidence-preserving normalization
 - issuer-scoped learning strategies
 
----
-
-## Demo
-
-A copyright-safe toy demo (fake company, fake numbers) is provided under:
-```
-examples/sample_inputs/
-examples/sample_outputs/
-```
-
-See `docs/how-to-run-demo.md`.
 
 ---
 
