@@ -1,0 +1,197 @@
+{
+  "run_id": "4e8b8e86-04f9-453a-bacd-93b65e76fdd3",
+  "issuer": "NVDA",
+  "form_type": "10-K",
+  "created_at": "2026-01-07T04:40:05Z",
+  "overall_confidence": 0.8833333333333333,
+  "output_rows": 205,
+  "statements": {
+    "IS": {
+      "coverage": 0.9999999999999999,
+      "margin": 1.0,
+      "locate_confidence": 0.9999999999999999,
+      "confidence": 0.9482758620689655,
+      "missing_signals": [],
+      "best_score": 242,
+      "second_score": 0,
+      "chosen_pages": [
+        54
+      ],
+      "extract_confidence": 1.0,
+      "normalize_confidence": 0.9482758620689655,
+      "yield": {
+        "extract": {
+          "engine_requested": "auto",
+          "engine_used": "pdfplumber",
+          "engine_mode": "stream",
+          "engine_available": false,
+          "pages_attempted": [
+            54
+          ],
+          "tables_found": 1,
+          "cells_total": 216,
+          "rows_total": 24,
+          "cols_max": 9,
+          "nonempty_cells": 91,
+          "numeric_cells": 55,
+          "numeric_density": 0.6043956043956044,
+          "errors": [
+            {
+              "where": "camelot",
+              "error": "ModuleNotFoundError: No module named 'camelot'"
+            }
+          ]
+        },
+        "normalize": {
+          "rows_candidate": 58,
+          "rows_emitted": 55,
+          "rows_dropped": 3,
+          "drop_rate": 0.05172413793103448,
+          "drop_reasons": {
+            "NOT_NUMERIC": 3
+          },
+          "periods_detected": [
+            "2023-FY",
+            "2022-FY",
+            "2021-FY"
+          ],
+          "units_detected": "USD_millions"
+        }
+      }
+    },
+    "BS": {
+      "coverage": 0.9999999999999999,
+      "margin": 1.0,
+      "locate_confidence": 0.9999999999999999,
+      "confidence": 0.8833333333333333,
+      "missing_signals": [],
+      "best_score": 293,
+      "second_score": 0,
+      "chosen_pages": [
+        56
+      ],
+      "extract_confidence": 1.0,
+      "normalize_confidence": 0.8833333333333333,
+      "yield": {
+        "extract": {
+          "engine_requested": "auto",
+          "engine_used": "pdfplumber",
+          "engine_mode": "stream",
+          "engine_available": false,
+          "pages_attempted": [
+            56
+          ],
+          "tables_found": 1,
+          "cells_total": 210,
+          "rows_total": 35,
+          "cols_max": 6,
+          "nonempty_cells": 98,
+          "numeric_cells": 53,
+          "numeric_density": 0.5408163265306123,
+          "errors": [
+            {
+              "where": "camelot",
+              "error": "ModuleNotFoundError: No module named 'camelot'"
+            }
+          ]
+        },
+        "normalize": {
+          "rows_candidate": 60,
+          "rows_emitted": 53,
+          "rows_dropped": 7,
+          "drop_rate": 0.11666666666666667,
+          "drop_reasons": {
+            "NOT_NUMERIC": 7
+          },
+          "periods_detected": [
+            "2023-FY",
+            "2022-FY"
+          ],
+          "units_detected": "USD_millions"
+        }
+      }
+    },
+    "CF": {
+      "coverage": 1.0,
+      "margin": 1.0,
+      "locate_confidence": 1.0,
+      "confidence": 0.9509803921568627,
+      "missing_signals": [],
+      "best_score": 278,
+      "second_score": 0,
+      "chosen_pages": [
+        58
+      ],
+      "extract_confidence": 1.0,
+      "normalize_confidence": 0.9509803921568627,
+      "yield": {
+        "extract": {
+          "engine_requested": "auto",
+          "engine_used": "pdfplumber",
+          "engine_mode": "stream",
+          "engine_available": false,
+          "pages_attempted": [
+            58
+          ],
+          "tables_found": 1,
+          "cells_total": 360,
+          "rows_total": 40,
+          "cols_max": 9,
+          "nonempty_cells": 157,
+          "numeric_cells": 97,
+          "numeric_density": 0.6178343949044586,
+          "errors": [
+            {
+              "where": "camelot",
+              "error": "ModuleNotFoundError: No module named 'camelot'"
+            }
+          ]
+        },
+        "normalize": {
+          "rows_candidate": 102,
+          "rows_emitted": 97,
+          "rows_dropped": 5,
+          "drop_rate": 0.049019607843137254,
+          "drop_reasons": {
+            "NOT_NUMERIC": 5
+          },
+          "periods_detected": [
+            "2023-FY",
+            "2022-FY",
+            "2021-FY"
+          ],
+          "units_detected": "USD_millions"
+        }
+      }
+    }
+  },
+  "coherence": {
+    "coherence": 1.0,
+    "span": 4,
+    "order_bonus": 0.05,
+    "proximity": 1.0
+  },
+  "toc": {
+    "found": false,
+    "window": null,
+    "debug": {
+      "toc_pages": "2",
+      "toc_entries": "{'ANCHOR': 47}",
+      "toc_anchor_best_score": "235",
+      "toc_anchor_best_line": "Item 8. Financial Statements and Supplementary Data 47",
+      "toc_anchor_best_reasons": "item_match,pos:FINANCIAL\\s+STATEMENTS?,pos:SUPPLEMENTARY\\s+(DATA|INFORMATION),pos:FINANCIAL\\s+STATEMENTS?\\s+AND\\s+SUPPLEMENTARY\\s+(DATA|INFORMATION),pos:FINANCIAL\\s+STATEMENTS?\\b,token_boost",
+      "toc_anchor_status": "ok",
+      "toc_window_reason": "mapped_anchor:47"
+    }
+  },
+  "why_text": "Run: 4e8b8e86-04f9-453a-bacd-93b65e76fdd3\nIssuer: NVDA | Form: 10-K\nOverall confidence: 0.883\n\nTop causes (ranked):\n- [RUN] TOC not found or not usable \u2192 scan window may be wide \u2192 near ties more likely\n- [BS] Normalization yield is low \u2192 many rows dropped (period/metric parsing)\n- [IS] Normalization yield is low \u2192 many rows dropped (period/metric parsing)\n- [CF] Normalization yield is low \u2192 many rows dropped (period/metric parsing)",
+  "auto_fixes": [
+    {
+      "kind": "CONFIG_HINT",
+      "name": "full_scan",
+      "value": true,
+      "scope": "issuer",
+      "why": "TOC not found; full scan may reduce misses for this issuer."
+    }
+  ]
+}

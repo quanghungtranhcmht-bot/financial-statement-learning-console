@@ -1,0 +1,208 @@
+Company,Ticker,Statement,Metric_Name,Period,Period_End,Period_Type,Duration_Months,Frequency,Value,Unit,Period_Header_Evidence,Period_Confidence,PDF_Page,Source
+NVIDIA,NVDA,IS,Revenue $,2023-FY,2023-01-29,FY,12,Annual,26974.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Revenue $,2022-FY,2022-01-29,FY,12,Annual,26914.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Revenue $,2021-FY,2021-01-29,FY,12,Annual,16675.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Cost of revenue,2023-FY,2023-01-29,FY,12,Annual,11618.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Cost of revenue,2022-FY,2022-01-29,FY,12,Annual,9439.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Cost of revenue,2021-FY,2021-01-29,FY,12,Annual,6279.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Gross profit,2023-FY,2023-01-29,FY,12,Annual,15356.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Gross profit,2022-FY,2022-01-29,FY,12,Annual,17475.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Gross profit,2021-FY,2021-01-29,FY,12,Annual,10396.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Research and development,2023-FY,2023-01-29,FY,12,Annual,7339.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Research and development,2022-FY,2022-01-29,FY,12,Annual,5268.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Research and development,2021-FY,2021-01-29,FY,12,Annual,3924.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Sales, general and administrative",2023-FY,2023-01-29,FY,12,Annual,2440.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Sales, general and administrative",2022-FY,2022-01-29,FY,12,Annual,2166.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Sales, general and administrative",2021-FY,2021-01-29,FY,12,Annual,1940.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Acquisition termination cost,2023-FY,2023-01-29,FY,12,Annual,1353.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Total operating expenses,2023-FY,2023-01-29,FY,12,Annual,11132.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Total operating expenses,2022-FY,2022-01-29,FY,12,Annual,7434.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Total operating expenses,2021-FY,2021-01-29,FY,12,Annual,5864.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income from operations,2023-FY,2023-01-29,FY,12,Annual,4224.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income from operations,2022-FY,2022-01-29,FY,12,Annual,10041.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income from operations,2021-FY,2021-01-29,FY,12,Annual,4532.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest income,2023-FY,2023-01-29,FY,12,Annual,267.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest income,2022-FY,2022-01-29,FY,12,Annual,29.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest income,2021-FY,2021-01-29,FY,12,Annual,57.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest expense,2023-FY,2023-01-29,FY,12,Annual,-262.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest expense,2022-FY,2022-01-29,FY,12,Annual,-236.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Interest expense,2021-FY,2021-01-29,FY,12,Annual,-184.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other, net",2023-FY,2023-01-29,FY,12,Annual,-48.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other, net",2022-FY,2022-01-29,FY,12,Annual,107.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other, net",2021-FY,2021-01-29,FY,12,Annual,4.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other income (expense), net",2023-FY,2023-01-29,FY,12,Annual,-43.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other income (expense), net",2022-FY,2022-01-29,FY,12,Annual,-100.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,"Other income (expense), net",2021-FY,2021-01-29,FY,12,Annual,-123.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income before income tax,2023-FY,2023-01-29,FY,12,Annual,4181.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income before income tax,2022-FY,2022-01-29,FY,12,Annual,9941.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income before income tax,2021-FY,2021-01-29,FY,12,Annual,4409.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income tax expense (benefit),2023-FY,2023-01-29,FY,12,Annual,-187.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income tax expense (benefit),2022-FY,2022-01-29,FY,12,Annual,189.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Income tax expense (benefit),2021-FY,2021-01-29,FY,12,Annual,77.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Net income $,2023-FY,2023-01-29,FY,12,Annual,4368.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Net income $,2022-FY,2022-01-29,FY,12,Annual,9752.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Net income $,2021-FY,2021-01-29,FY,12,Annual,4332.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic $,2023-FY,2023-01-29,FY,12,Annual,1.76,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic $,2022-FY,2022-01-29,FY,12,Annual,3.91,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic $,2021-FY,2021-01-29,FY,12,Annual,1.76,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted $,2023-FY,2023-01-29,FY,12,Annual,1.74,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted $,2022-FY,2022-01-29,FY,12,Annual,3.85,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted $,2021-FY,2021-01-29,FY,12,Annual,1.73,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic,2023-FY,2023-01-29,FY,12,Annual,2487.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic,2022-FY,2022-01-29,FY,12,Annual,2496.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Basic,2021-FY,2021-01-29,FY,12,Annual,2467.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted,2023-FY,2023-01-29,FY,12,Annual,2507.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted,2022-FY,2022-01-29,FY,12,Annual,2535.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,IS,Diluted,2021-FY,2021-01-29,FY,12,Annual,2510.0,USD_millions,Year Ended,high,54,NVDA 10-K page=54 table=1
+NVIDIA,NVDA,BS,Cash and cash equivalents $,2023-FY,2023-01-30,AS_OF,,PointInTime,3389.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Cash and cash equivalents $,2022-FY,2022-01-30,AS_OF,,PointInTime,1990.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Marketable securities,2023-FY,2023-01-30,AS_OF,,PointInTime,9907.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Marketable securities,2022-FY,2022-01-30,AS_OF,,PointInTime,19218.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Accounts receivable, net",2023-FY,2023-01-30,AS_OF,,PointInTime,3827.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Accounts receivable, net",2022-FY,2022-01-30,AS_OF,,PointInTime,4650.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Inventories,2023-FY,2023-01-30,AS_OF,,PointInTime,5159.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Inventories,2022-FY,2022-01-30,AS_OF,,PointInTime,2605.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Prepaid expenses and other current assets,2023-FY,2023-01-30,AS_OF,,PointInTime,791.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Prepaid expenses and other current assets,2022-FY,2022-01-30,AS_OF,,PointInTime,366.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total current assets,2023-FY,2023-01-30,AS_OF,,PointInTime,23073.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total current assets,2022-FY,2022-01-30,AS_OF,,PointInTime,28829.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Property and equipment, net",2023-FY,2023-01-30,AS_OF,,PointInTime,3807.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Property and equipment, net",2022-FY,2022-01-30,AS_OF,,PointInTime,2778.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Operating lease assets,2023-FY,2023-01-30,AS_OF,,PointInTime,1038.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Operating lease assets,2022-FY,2022-01-30,AS_OF,,PointInTime,829.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Goodwill,2023-FY,2023-01-30,AS_OF,,PointInTime,4372.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Goodwill,2022-FY,2022-01-30,AS_OF,,PointInTime,4349.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Intangible assets, net",2023-FY,2023-01-30,AS_OF,,PointInTime,1676.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Intangible assets, net",2022-FY,2022-01-30,AS_OF,,PointInTime,2339.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Deferred income tax assets,2023-FY,2023-01-30,AS_OF,,PointInTime,3396.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Deferred income tax assets,2022-FY,2022-01-30,AS_OF,,PointInTime,1222.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Other assets,2023-FY,2023-01-30,AS_OF,,PointInTime,3820.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Other assets,2022-FY,2022-01-30,AS_OF,,PointInTime,3841.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total assets $,2023-FY,2023-01-30,AS_OF,,PointInTime,41182.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total assets $,2022-FY,2022-01-30,AS_OF,,PointInTime,44187.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accounts payable $,2023-FY,2023-01-30,AS_OF,,PointInTime,1193.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accounts payable $,2022-FY,2022-01-30,AS_OF,,PointInTime,1783.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accrued and other current liabilities,2023-FY,2023-01-30,AS_OF,,PointInTime,4120.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accrued and other current liabilities,2022-FY,2022-01-30,AS_OF,,PointInTime,2552.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Short-term debt,2023-FY,2023-01-30,AS_OF,,PointInTime,1250.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total current liabilities,2023-FY,2023-01-30,AS_OF,,PointInTime,6563.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total current liabilities,2022-FY,2022-01-30,AS_OF,,PointInTime,4335.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Long-term debt,2023-FY,2023-01-30,AS_OF,,PointInTime,9703.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Long-term debt,2022-FY,2022-01-30,AS_OF,,PointInTime,10946.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Long-term operating lease liabilities,2023-FY,2023-01-30,AS_OF,,PointInTime,902.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Long-term operating lease liabilities,2022-FY,2022-01-30,AS_OF,,PointInTime,741.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Other long-term liabilities,2023-FY,2023-01-30,AS_OF,,PointInTime,1913.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Other long-term liabilities,2022-FY,2022-01-30,AS_OF,,PointInTime,1553.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total liabilities,2023-FY,2023-01-30,AS_OF,,PointInTime,19081.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total liabilities,2022-FY,2022-01-30,AS_OF,,PointInTime,17575.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Common stock, $0.001 par value; 8,000 shares authorized; 2,466 shares issued and outstanding
+as of January 29, 2023; 2,506 shares issued and outstanding as of January 30, 2022",2023-FY,2023-01-30,AS_OF,,PointInTime,2.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,"Common stock, $0.001 par value; 8,000 shares authorized; 2,466 shares issued and outstanding
+as of January 29, 2023; 2,506 shares issued and outstanding as of January 30, 2022",2022-FY,2022-01-30,AS_OF,,PointInTime,3.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Additional paid-in capital,2023-FY,2023-01-30,AS_OF,,PointInTime,11971.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Additional paid-in capital,2022-FY,2022-01-30,AS_OF,,PointInTime,10385.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accumulated other comprehensive loss,2023-FY,2023-01-30,AS_OF,,PointInTime,-43.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Accumulated other comprehensive loss,2022-FY,2022-01-30,AS_OF,,PointInTime,-11.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Retained earnings,2023-FY,2023-01-30,AS_OF,,PointInTime,10171.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Retained earnings,2022-FY,2022-01-30,AS_OF,,PointInTime,16235.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total shareholders' equity,2023-FY,2023-01-30,AS_OF,,PointInTime,22101.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total shareholders' equity,2022-FY,2022-01-30,AS_OF,,PointInTime,26612.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total liabilities and shareholders' equity $,2023-FY,2023-01-30,AS_OF,,PointInTime,41182.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,BS,Total liabilities and shareholders' equity $,2022-FY,2022-01-30,AS_OF,,PointInTime,44187.0,USD_millions,Table of Contents,high,56,NVDA 10-K page=56 table=1
+NVIDIA,NVDA,CF,Net income $,2023-FY,2023-01-29,FY,12,Annual,4368.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net income $,2022-FY,2022-01-29,FY,12,Annual,9752.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net income $,2021-FY,2021-01-29,FY,12,Annual,4332.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Stock-based compensation expense,2023-FY,2023-01-29,FY,12,Annual,2709.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Stock-based compensation expense,2022-FY,2022-01-29,FY,12,Annual,2004.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Stock-based compensation expense,2021-FY,2021-01-29,FY,12,Annual,1397.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Depreciation and amortization,2023-FY,2023-01-29,FY,12,Annual,1544.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Depreciation and amortization,2022-FY,2022-01-29,FY,12,Annual,1174.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Depreciation and amortization,2021-FY,2021-01-29,FY,12,Annual,1098.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Acquisition termination cost,2023-FY,2023-01-29,FY,12,Annual,1353.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Losses (gains) on investments in non-affiliates, net",2023-FY,2023-01-29,FY,12,Annual,45.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Losses (gains) on investments in non-affiliates, net",2022-FY,2022-01-29,FY,12,Annual,-100.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Deferred income taxes,2023-FY,2023-01-29,FY,12,Annual,-2164.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Deferred income taxes,2022-FY,2022-01-29,FY,12,Annual,-406.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Deferred income taxes,2021-FY,2021-01-29,FY,12,Annual,-282.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2023-FY,2023-01-29,FY,12,Annual,-7.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2022-FY,2022-01-29,FY,12,Annual,47.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2021-FY,2021-01-29,FY,12,Annual,-20.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts receivable,2023-FY,2023-01-29,FY,12,Annual,822.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts receivable,2022-FY,2022-01-29,FY,12,Annual,-2215.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts receivable,2021-FY,2021-01-29,FY,12,Annual,-550.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Inventories,2023-FY,2023-01-29,FY,12,Annual,-2554.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Inventories,2022-FY,2022-01-29,FY,12,Annual,-774.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Inventories,2021-FY,2021-01-29,FY,12,Annual,-524.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Prepaid expenses and other assets,2023-FY,2023-01-29,FY,12,Annual,-1517.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Prepaid expenses and other assets,2022-FY,2022-01-29,FY,12,Annual,-1715.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Prepaid expenses and other assets,2021-FY,2021-01-29,FY,12,Annual,-394.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts payable,2023-FY,2023-01-29,FY,12,Annual,-551.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts payable,2022-FY,2022-01-29,FY,12,Annual,568.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accounts payable,2021-FY,2021-01-29,FY,12,Annual,312.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accrued and other current liabilities,2023-FY,2023-01-29,FY,12,Annual,1341.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accrued and other current liabilities,2022-FY,2022-01-29,FY,12,Annual,581.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Accrued and other current liabilities,2021-FY,2021-01-29,FY,12,Annual,290.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other long-term liabilities,2023-FY,2023-01-29,FY,12,Annual,252.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other long-term liabilities,2022-FY,2022-01-29,FY,12,Annual,192.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other long-term liabilities,2021-FY,2021-01-29,FY,12,Annual,163.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by operating activities,2023-FY,2023-01-29,FY,12,Annual,5641.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by operating activities,2022-FY,2022-01-29,FY,12,Annual,9108.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by operating activities,2021-FY,2021-01-29,FY,12,Annual,5822.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from maturities of marketable securities,2023-FY,2023-01-29,FY,12,Annual,19425.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from maturities of marketable securities,2022-FY,2022-01-29,FY,12,Annual,15197.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from maturities of marketable securities,2021-FY,2021-01-29,FY,12,Annual,8792.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from sales of marketable securities,2023-FY,2023-01-29,FY,12,Annual,1806.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from sales of marketable securities,2022-FY,2022-01-29,FY,12,Annual,1023.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds from sales of marketable securities,2021-FY,2021-01-29,FY,12,Annual,527.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases of marketable securities,2023-FY,2023-01-29,FY,12,Annual,-11897.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases of marketable securities,2022-FY,2022-01-29,FY,12,Annual,-24787.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases of marketable securities,2021-FY,2021-01-29,FY,12,Annual,-19308.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases related to property and equipment and intangible assets,2023-FY,2023-01-29,FY,12,Annual,-1833.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases related to property and equipment and intangible assets,2022-FY,2022-01-29,FY,12,Annual,-976.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Purchases related to property and equipment and intangible assets,2021-FY,2021-01-29,FY,12,Annual,-1128.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Acquisitions, net of cash acquired",2023-FY,2023-01-29,FY,12,Annual,-49.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Acquisitions, net of cash acquired",2022-FY,2022-01-29,FY,12,Annual,-263.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Acquisitions, net of cash acquired",2021-FY,2021-01-29,FY,12,Annual,-8524.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Investments and other, net",2023-FY,2023-01-29,FY,12,Annual,-77.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Investments and other, net",2022-FY,2022-01-29,FY,12,Annual,-24.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Investments and other, net",2021-FY,2021-01-29,FY,12,Annual,-34.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) investing activities,2023-FY,2023-01-29,FY,12,Annual,7375.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) investing activities,2022-FY,2022-01-29,FY,12,Annual,-9830.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) investing activities,2021-FY,2021-01-29,FY,12,Annual,-19675.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds related to employee stock plans,2023-FY,2023-01-29,FY,12,Annual,355.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds related to employee stock plans,2022-FY,2022-01-29,FY,12,Annual,281.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Proceeds related to employee stock plans,2021-FY,2021-01-29,FY,12,Annual,194.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Payments related to repurchases of common stock,2023-FY,2023-01-29,FY,12,Annual,-10039.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Payments related to tax on restricted stock units,2023-FY,2023-01-29,FY,12,Annual,-1475.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Payments related to tax on restricted stock units,2022-FY,2022-01-29,FY,12,Annual,-1904.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Payments related to tax on restricted stock units,2021-FY,2021-01-29,FY,12,Annual,-942.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Dividends paid,2023-FY,2023-01-29,FY,12,Annual,-398.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Dividends paid,2022-FY,2022-01-29,FY,12,Annual,-399.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Dividends paid,2021-FY,2021-01-29,FY,12,Annual,-395.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Principal payments on property and equipment,2023-FY,2023-01-29,FY,12,Annual,-58.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Principal payments on property and equipment,2022-FY,2022-01-29,FY,12,Annual,-83.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Principal payments on property and equipment,2021-FY,2021-01-29,FY,12,Annual,-17.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Issuance of debt, net of issuance costs —",2023-FY,2023-01-29,FY,12,Annual,4977.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Issuance of debt, net of issuance costs —",2022-FY,2022-01-29,FY,12,Annual,4968.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Repayment of debt —,2023-FY,2023-01-29,FY,12,Annual,-1000.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2023-FY,2023-01-29,FY,12,Annual,-2.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2022-FY,2022-01-29,FY,12,Annual,-7.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Other,2021-FY,2021-01-29,FY,12,Annual,-4.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) financing activities,2023-FY,2023-01-29,FY,12,Annual,-11617.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) financing activities,2022-FY,2022-01-29,FY,12,Annual,1865.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Net cash provided by (used in) financing activities,2021-FY,2021-01-29,FY,12,Annual,3804.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Change in cash and cash equivalents,2023-FY,2023-01-29,FY,12,Annual,1399.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Change in cash and cash equivalents,2022-FY,2022-01-29,FY,12,Annual,1143.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Change in cash and cash equivalents,2021-FY,2021-01-29,FY,12,Annual,-10049.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at beginning of period,2023-FY,2023-01-29,FY,12,Annual,1990.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at beginning of period,2022-FY,2022-01-29,FY,12,Annual,847.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at beginning of period,2021-FY,2021-01-29,FY,12,Annual,10896.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at end of period $,2023-FY,2023-01-29,FY,12,Annual,3389.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at end of period $,2022-FY,2022-01-29,FY,12,Annual,1990.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash and cash equivalents at end of period $,2021-FY,2021-01-29,FY,12,Annual,847.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Cash paid for income taxes, net $",2023-FY,2023-01-29,FY,12,Annual,1404.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Cash paid for income taxes, net $",2022-FY,2022-01-29,FY,12,Annual,396.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,"Cash paid for income taxes, net $",2021-FY,2021-01-29,FY,12,Annual,249.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash paid for interest $,2023-FY,2023-01-29,FY,12,Annual,254.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash paid for interest $,2022-FY,2022-01-29,FY,12,Annual,246.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1
+NVIDIA,NVDA,CF,Cash paid for interest $,2021-FY,2021-01-29,FY,12,Annual,138.0,USD_millions,Year Ended,high,58,NVDA 10-K page=58 table=1

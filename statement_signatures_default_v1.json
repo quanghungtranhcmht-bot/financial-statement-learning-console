@@ -1,0 +1,248 @@
+{
+  "version": "1.2",
+  "title_keywords": {
+    "IS": [
+      "CONSOLIDATED STATEMENTS OF INCOME",
+      "CONSOLIDATED STATEMENT OF INCOME",
+      "CONSOLIDATED STATEMENTS OF OPERATIONS",
+      "CONSOLIDATED STATEMENT OF OPERATIONS",
+      "CONSOLIDATED STATEMENTS OF EARNINGS",
+      "CONSOLIDATED STATEMENT OF EARNINGS",
+      "STATEMENTS OF INCOME",
+      "STATEMENT OF INCOME",
+      "STATEMENTS OF OPERATIONS",
+      "STATEMENT OF OPERATIONS"
+    ],
+    "BS": [
+      "CONSOLIDATED BALANCE SHEETS",
+      "CONSOLIDATED BALANCE SHEET",
+      "BALANCE SHEETS",
+      "BALANCE SHEET"
+    ],
+    "CF": [
+      "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+      "CONSOLIDATED STATEMENT OF CASH FLOWS",
+      "STATEMENTS OF CASH FLOWS",
+      "STATEMENT OF CASH FLOWS"
+    ]
+  },
+  "unit_gates": {
+    "IS": [
+      "(IN MILLIONS",
+      "(IN THOUSANDS",
+      "(IN BILLIONS",
+      "MILLIONS OF DOLLARS",
+      "MILLION OF DOLLARS",
+      "MILLIONS",
+      "MILLION",
+      "THOUSANDS OF DOLLARS",
+      "THOUSAND OF DOLLARS",
+      "THOUSANDS",
+      "THOUSAND",
+      "EXCEPT PER SHARE",
+      "PER SHARE",
+      "DOLLARS IN MILLIONS",
+      "DOLLARS IN THOUSANDS"
+    ],
+    "BS": [
+      "(IN MILLIONS",
+      "(IN THOUSANDS",
+      "(IN BILLIONS",
+      "MILLIONS OF DOLLARS",
+      "MILLION OF DOLLARS",
+      "MILLIONS",
+      "MILLION",
+      "THOUSANDS OF DOLLARS",
+      "THOUSAND OF DOLLARS",
+      "THOUSANDS",
+      "THOUSAND",
+      "EXCEPT PAR VALUE",
+      "DOLLARS IN MILLIONS",
+      "DOLLARS IN THOUSANDS"
+    ],
+    "CF": [
+      "(IN MILLIONS",
+      "(IN THOUSANDS",
+      "(IN BILLIONS",
+      "MILLIONS OF DOLLARS",
+      "MILLION OF DOLLARS",
+      "MILLIONS",
+      "MILLION",
+      "THOUSANDS OF DOLLARS",
+      "THOUSAND OF DOLLARS",
+      "THOUSANDS",
+      "THOUSAND",
+      "DOLLARS IN MILLIONS",
+      "DOLLARS IN THOUSANDS"
+    ]
+  },
+  "toc_label_patterns": {
+    "BS": [
+      "\\bBALANCE\\s+SHEETS?\\b",
+      "\\bSTATEMENTS?\\s+OF\\s+FINANCIAL\\s+POSITION\\b"
+    ],
+    "IS": [
+      "\\bINCOME\\s+STATEMENTS?\\b",
+      "\\bSTATEMENTS?\\s+OF\\s+(INCOME|OPERATIONS|EARNINGS)\\b",
+      "\\bSTATEMENTS?\\s+OF\\s+OPERATIONS\\b"
+    ],
+    "CF": [
+      "\\bCASH\\s+FLOWS?\\s+STATEMENTS?\\b",
+      "\\bSTATEMENTS?\\s+OF\\s+CASH\\s+FLOWS?\\b",
+      "\\bCASH\\s+FLOW\\s+STATEMENTS?\\b"
+    ]
+  },
+  "negative_page_patterns": [
+    "\\bTABLE\\s+OF\\s+CONTENTS\\b",
+    "\\bINDEX\\s+TO\\s+FINANCIAL\\s+STATEMENTS\\b",
+    "\\bINDEX\\s+TO\\s+CONSOLIDATED\\s+FINANCIAL\\s+STATEMENTS\\b",
+    "\\bEXHIBITS?\\b"
+  ],
+  "toc_anchor_signatures": {
+    "10-K": {
+      "item_patterns": [
+        "\\bITEM\\s+8\\b",
+        "^\\s*8(\\.|:)\\s"
+      ],
+      "positive_patterns": [
+        "FINANCIAL\\s+STATEMENTS?",
+        "SUPPLEMENTARY\\s+(DATA|INFORMATION)",
+        "FINANCIAL\\s+STATEMENT\\s+SCHEDULES?",
+        "INDEX\\s+TO\\s+(CONSOLIDATED\\s+)?FINANCIAL\\s+STATEMENTS?",
+        "CONSOLIDATED\\s+FINANCIAL\\s+STATEMENTS?",
+        "FINANCIAL\\s+STATEMENTS?\\s+AND\\s+SUPPLEMENTARY\\s+(DATA|INFORMATION)",
+        "FINANCIAL\\s+STATEMENTS?\\b"
+      ],
+      "negative_patterns": [
+        "MANAGEMENT\\S*\\s+DISCUSSION",
+        "QUANTITATIVE\\s+AND\\s+QUALITATIVE",
+        "CONTROLS\\s+AND\\s+PROCEDURES",
+        "RISK\\s+FACTORS",
+        "EXHIBITS?"
+      ],
+      "item_weight": 100,
+      "positive_weight": 30,
+      "negative_weight": 40,
+      "min_score": 120
+    },
+    "10-Q": {
+      "item_patterns": [
+        "\\bPART\\s+I\\b.*\\bITEM\\s+1\\b",
+        "\\bITEM\\s+1\\b",
+        "^\\s*1(\\.|:)\\s"
+      ],
+      "positive_patterns": [
+        "FINANCIAL\\s+STATEMENTS?",
+        "FINANCIAL\\s+INFORMATION",
+        "UNAUDITED",
+        "CONDENSED\\s+CONSOLIDATED\\s+FINANCIAL\\s+STATEMENTS?"
+      ],
+      "negative_patterns": [
+        "MANAGEMENT\\S*\\s+DISCUSSION",
+        "QUANTITATIVE\\s+AND\\s+QUALITATIVE",
+        "CONTROLS\\s+AND\\s+PROCEDURES",
+        "RISK\\s+FACTORS",
+        "EXHIBITS?"
+      ],
+      "item_weight": 100,
+      "positive_weight": 30,
+      "negative_weight": 40,
+      "min_score": 110
+    }
+  },
+  "content_anchor_buckets": {
+    "BS": [
+      {
+        "name": "assets",
+        "patterns": [
+          "\\bASSETS\\b",
+          "\\bTOTAL\\s+ASSETS\\b",
+          "\\bCURRENT\\s+ASSETS\\b"
+        ],
+        "weight": 18
+      },
+      {
+        "name": "liabilities",
+        "patterns": [
+          "\\bLIABILITIES\\b",
+          "\\bTOTAL\\s+LIABILITIES\\b",
+          "\\bCURRENT\\s+LIABILITIES\\b"
+        ],
+        "weight": 18
+      },
+      {
+        "name": "equity",
+        "patterns": [
+          "\\b(STOCKHOLDERS'|SHAREHOLDERS')\\s+EQUITY\\b",
+          "\\bTOTAL\\s+(STOCKHOLDERS'|SHAREHOLDERS')\\s+EQUITY\\b"
+        ],
+        "weight": 14
+      }
+    ],
+    "IS": [
+      {
+        "name": "revenue",
+        "patterns": [
+          "\\b(NET|TOTAL)\\s+REVENUE(S)?\\b",
+          "\\bSALES\\b"
+        ],
+        "weight": 12
+      },
+      {
+        "name": "gross_profit",
+        "patterns": [
+          "\\bGROSS\\s+PROFIT\\b"
+        ],
+        "weight": 10
+      },
+      {
+        "name": "operating_income",
+        "patterns": [
+          "\\bOPERATING\\s+INCOME\\b",
+          "\\bINCOME\\s+FROM\\s+OPERATIONS\\b"
+        ],
+        "weight": 10
+      },
+      {
+        "name": "net_income",
+        "patterns": [
+          "\\bNET\\s+(INCOME|LOSS)\\b"
+        ],
+        "weight": 12
+      }
+    ],
+    "CF": [
+      {
+        "name": "operating",
+        "patterns": [
+          "\\bOPERATING\\s+ACTIVITIES\\b",
+          "\\bNET\\s+CASH\\s+(PROVIDED\\s+BY|USED\\s+IN)\\s+OPERATING\\b"
+        ],
+        "weight": 14
+      },
+      {
+        "name": "investing",
+        "patterns": [
+          "\\bINVESTING\\s+ACTIVITIES\\b",
+          "\\bNET\\s+CASH\\s+(PROVIDED\\s+BY|USED\\s+IN)\\s+INVESTING\\b"
+        ],
+        "weight": 14
+      },
+      {
+        "name": "financing",
+        "patterns": [
+          "\\bFINANCING\\s+ACTIVITIES\\b",
+          "\\bNET\\s+CASH\\s+(PROVIDED\\s+BY|USED\\s+IN)\\s+FINANCING\\b"
+        ],
+        "weight": 14
+      },
+      {
+        "name": "cash_equivalents",
+        "patterns": [
+          "\\bCASH\\s+AND\\s+CASH\\s+EQUIVALENTS\\b"
+        ],
+        "weight": 8
+      }
+    ]
+  }
+}

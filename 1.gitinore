@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# local state
+fs_learning.sqlite
+artifacts/
+runs/
+
+# builds
+dist/
+build/
+*.spec.user
+
+# filings 
+*.pdf

@@ -1,0 +1,29 @@
+{
+  "document_key": "EXAMPLE_2024_10K",
+  "pdf_path": "/absolute/path/to/EXAMPLE_2024_10K.pdf",
+  "issuer_id": "EXMP",
+  "form_type": "10-K",
+  "gold_pages": {
+    "IS": [
+      12
+    ],
+    "BS": [
+      14
+    ],
+    "CF": [
+      16
+    ]
+  },
+  "period_gold": {
+    "IS": "FY",
+    "BS": "POINT_IN_TIME",
+    "CF": "FY"
+  },
+  "notes_false_positive_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

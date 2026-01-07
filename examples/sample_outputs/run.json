@@ -1,0 +1,145 @@
+{
+  "run_id": "4e8b8e86-04f9-453a-bacd-93b65e76fdd3",
+  "document": {
+    "pdf_path": "C:\\financial-statement-learning-console\\FinancialLearningConsole\\PDFs\\NVDA_2023_10K.pdf",
+    "issuer_id": "NVDA",
+    "company": "NVIDIA",
+    "form_type": "10-K"
+  },
+  "config": {
+    "signature_file": "C:\\Users\\quang\\AppData\\Local\\FinancialLearningConsole\\statement_signatures_default_v1.json",
+    "base_signature_file": "C:\\Users\\quang\\AppData\\Local\\FinancialLearningConsole\\statement_signatures_default_v1.json",
+    "merged_signature_file": "C:\\Users\\quang\\AppData\\Local\\FinancialLearningConsole\\artifacts\\4e8b8e86-04f9-453a-bacd-93b65e76fdd3\\merged_signatures.json",
+    "issuer_overrides_file": "C:\\Users\\quang\\AppData\\Local\\FinancialLearningConsole\\issuer_overrides\\NVDA.json",
+    "engine": "auto",
+    "flavor": "stream",
+    "scan_start": 44,
+    "scan_end": 67,
+    "full_scan": false,
+    "toc_narrow": true,
+    "cluster_span": 6,
+    "cluster_top_k": 8
+  },
+  "toc_debug": {
+    "toc_pages": "2",
+    "toc_entries": "{'ANCHOR': 47}",
+    "toc_anchor_best_score": "235",
+    "toc_anchor_best_line": "Item 8. Financial Statements and Supplementary Data 47",
+    "toc_anchor_best_reasons": "item_match,pos:FINANCIAL\\s+STATEMENTS?,pos:SUPPLEMENTARY\\s+(DATA|INFORMATION),pos:FINANCIAL\\s+STATEMENTS?\\s+AND\\s+SUPPLEMENTARY\\s+(DATA|INFORMATION),pos:FINANCIAL\\s+STATEMENTS?\\b,token_boost",
+    "toc_anchor_status": "ok",
+    "toc_window_reason": "mapped_anchor:47"
+  },
+  "decisions": {
+    "IS": {
+      "chosen_pages": [
+        54
+      ],
+      "anchor_page": 54,
+      "confidence": 0.9482758620689655,
+      "score_best": 242,
+      "score_second": 0,
+      "reasons": [
+        "title",
+        "units",
+        "table_density",
+        "period_shape",
+        "anchor:revenue",
+        "anchor:gross_profit",
+        "anchor:operating_income",
+        "anchor:net_income"
+      ],
+      "header_evidence": "Table of Contents"
+    },
+    "BS": {
+      "chosen_pages": [
+        56
+      ],
+      "anchor_page": 56,
+      "confidence": 0.8833333333333333,
+      "score_best": 293,
+      "score_second": 0,
+      "reasons": [
+        "title",
+        "units",
+        "table_density",
+        "period_shape",
+        "anchor:assets",
+        "anchor:liabilities",
+        "anchor:equity"
+      ],
+      "header_evidence": "Table of Contents"
+    },
+    "CF": {
+      "chosen_pages": [
+        58
+      ],
+      "anchor_page": 58,
+      "confidence": 0.9509803921568627,
+      "score_best": 278,
+      "score_second": 0,
+      "reasons": [
+        "title",
+        "units",
+        "table_density",
+        "period_shape",
+        "cf_sections",
+        "anchor:operating",
+        "anchor:investing",
+        "anchor:financing",
+        "anchor:cash_equivalents"
+      ],
+      "header_evidence": "Table of Contents"
+    }
+  },
+  "candidates_top": {
+    "IS": [
+      {
+        "page_no": 54,
+        "score": 242,
+        "reasons": [
+          "title",
+          "units",
+          "table_density",
+          "period_shape",
+          "anchor:revenue",
+          "anchor:gross_profit",
+          "anchor:operating_income",
+          "anchor:net_income"
+        ]
+      }
+    ],
+    "BS": [
+      {
+        "page_no": 56,
+        "score": 293,
+        "reasons": [
+          "title",
+          "units",
+          "table_density",
+          "period_shape",
+          "anchor:assets",
+          "anchor:liabilities",
+          "anchor:equity"
+        ]
+      }
+    ],
+    "CF": [
+      {
+        "page_no": 58,
+        "score": 278,
+        "reasons": [
+          "title",
+          "units",
+          "table_density",
+          "period_shape",
+          "cf_sections",
+          "anchor:operating",
+          "anchor:investing",
+          "anchor:financing",
+          "anchor:cash_equivalents"
+        ]
+      }
+    ]
+  },
+  "created_at": "2026-01-07T04:39:48Z"
+}
