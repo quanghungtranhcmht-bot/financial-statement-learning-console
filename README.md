@@ -1,3 +1,12 @@
+> **TL;DR**  
+> A **deterministic desktop application** that ingests SEC 10-K / 10-Q PDFs and outputs  
+> **traceable, KPI-ready financial data (RAW_INPUT)** with:
+> - explainable diagnostics (why extraction worked or failed)
+> - issuer-scoped “learning” that never alters numbers
+> - full provenance (PDF → page → table → row)
+>
+> Built for **auditability, reproducibility, and correctness** — not AI guesswork.
+
 # Financial Statement Learning Console (Deterministic)
 
 A deterministic system for ingesting U.S. SEC 10-K / 10-Q PDFs and producing
@@ -49,12 +58,27 @@ extracted numeric values.
 - Replay + gating to compare baseline vs candidate signatures
 - Promotion workflow with rollback
 
-### Interfaces
-- **Desktop application (PySide6)** — recommended for end users
-- **Streamlit analyst console** — optional developer / power-user UI
+### Interface
+- **Desktop application (PySide6)** — primary interface for end users and reviewers
 
 ---
+## Desktop application (recommended)
 
+The primary interface is a **standalone desktop application** built with PySide6.
+It is designed for analysts and engineers who want a **local, inspectable, and
+reproducible workflow** without relying on cloud services or notebooks.
+
+Desktop features:
+- Ingest & run pipeline in-process (no subprocess issues)
+- Browse recent runs from local registry
+- Preview detected pages and evidence
+- Create and manage gold labels
+- Apply issuer-only proposals and rerun
+
+A Windows standalone build is provided in **GitHub Releases**.
+
+
+---
 ## Screenshots
 
 ### 1) Ingest & Run (Desktop)
@@ -119,49 +143,6 @@ Outputs include:
 - evidence artifacts (per run_id)
 
 Re-running with the same inputs and configuration is deterministic.
-
----
-
-## Desktop application (recommended)
-
-Install:
-```bash
-pip install -r requirements_desktop.txt
-```
-
-Run:
-```bash
-python -m desktop_app.main
-```
-
-Desktop features (MVP):
-- Ingest & run pipeline in-process (no subprocess issues)
-- Browse recent runs from local registry
-- Preview detected pages and evidence
-- Create and manage gold labels
-- Apply issuer-only proposals and rerun
-
-A Windows standalone build is provided in **GitHub Releases**.
-
----
-
-## Streamlit analyst console (optional)
-
-Install:
-```bash
-pip install -r requirements_ui.txt
-```
-
-Run:
-```bash
-streamlit run tools/run_streamlit_ui.py
-```
-
-Intended for:
-- inspection
-- replay analysis
-- diagnostics exploration
-- development workflows
 
 ---
 
